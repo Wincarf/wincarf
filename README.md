@@ -1,66 +1,68 @@
 # Alexander Lin
-**Data Science Student & Chemical Engineer** 📍 São Paulo, Brazil | [LinkedIn](SUO_LINK_DO_LINKEDIN_AQUI)
+**Data Science Student & Chemical Engineer** 📍 São Paulo, Brazil | [LinkedIn](https://www.linkedin.com/in/alexander-lin-b2bb9a14b/)
 
 ---
 
-## 🚀 Sobre Mim
-Altamente ambicioso, sou estudante de Ciência de Dados e Engenheiro Químico com um forte espírito empreendedor. Minha grande paixão é direcionar a **Inteligência Artificial** para solucionar desafios globais complexos, com foco especial no setor de **Saúde (Healthcare)**.
+## 🚀 About Me
+Highly ambitious Data Science student and Chemical Engineer with a strong entrepreneurial drive. I am deeply passionate about leveraging Artificial Intelligence to solve complex global challenges, particularly within the healthcare sector. 
 
-Sou um "maker" experiente, competidor assíduo de hackathons (mais de 10 eventos no currículo) e possuo um histórico de projetos técnicos premiados. Destaco-me pela liderança de times multidisciplinares, unindo profundo conhecimento técnico em Machine Learning com visão de negócios, resiliência e foco em impacto social. Meu objetivo de longo prazo é construir soluções tecnológicas bilionárias que transformem positivamente a sociedade.
-
----
-
-## 🛠️ Competências Técnicas & Certificações
-
-* **Inteligência Artificial & ML:** Machine Learning, Deep Learning, TensorFlow, Scikit-learn
-* **Linguagens & Análise de Dados:** Python, Análise de Dados, Microsoft Excel
-* **Metodologias:** Métodos Ágeis (Scrum)
-* **Certificações Financeiras:** AAI (Agente Autônomo de Investimento), CEA (Especialista em Investimentos ANBIMA)
+As an experienced "maker" and active hackathon competitor (having participated in over 10 events), I have a proven track record of developing award-winning technical projects. I thrive when leading cross-functional teams, combining deep technical expertise in machine learning with sharp business acumen and a strong commitment to generating social impact. My ultimate goal is to build high-scale, impact-driven tech solutions that positively transform society.
 
 ---
 
-## 🏆 Inovação, Projetos & Hackathons
+## 🛠️ Technical Skills & Certifications
+
+* **AI & Machine Learning:** Artificial Intelligence, Machine Learning, TensorFlow, Scikit-learn
+* **Data & Programming:** Python, Data Analysis, Microsoft Excel
+* **Methodologies:** Agile (Scrum)
+* **Financial Certifications:** AAI (Autonomous Investment Agent), CEA (ANBIMA Investment Specialist)
+
+---
+
+## 🏆 Innovation, Projects & Hackathons
 
 ### 🧬 Clin-Gen Insight | *AI Lead & Founder*
-*Menção Honrosa pelo Hospital das Clínicas (HCFMUSP) - Harvard HSIL Hackathon*
-* Desenvolvimento de um modelo preditivo baseado em IA (Python, TensorFlow, Scikit-learn) focado na detecção precoce de doenças raras (ex: síndromes de febre periódica) para mitigar o atraso no diagnóstico.
-* Responsável pela arquitetura da solução, pré-processamento de dados e engenharia de recursos (*feature engineering*) para identificar padrões ocultos em históricos clínicos e sintomas relatados por pacientes.
-* **Status Atual:** Estruturando o projeto para transformá-lo em uma startup de saúde voltada para impacto clínico real.
+*Honorable Mention by Hospital das Clínicas (HCFMUSP) — Harvard HSIL Hackathon*
+* Developed an AI-driven predictive model using Python, TensorFlow, and Scikit-learn for the early detection of rare diseases (e.g., periodic fever syndromes) to drastically reduce diagnostic delays.
+* Led the solution architecture, data preprocessing, and feature engineering to identify hidden patterns within patient-reported symptoms and clinical histories.
+* **Current Status:** Actively transforming this project into a healthcare startup focused on practical impact and clinical usability.
 
 ### 🧓 Elderly Care Impact Startup | *Team Lead*
-*3º Lugar na Convenção Nacional da JCI Brasil - JCI Impact Tank*
-* Liderança de equipe multidisciplinar na ideação e desenvolvimento de uma startup focada em melhoria da qualidade de vida e impacto social para a população idosa.
+*3rd Place at the JCI Brazil National Convention — JCI Impact Tank*
+* Led a multidisciplinary team to ideate and develop a startup focused on generating positive social impact and improving the quality of life for the elderly population.
 
-### 💡 Outras Participações em Hackathons
-* Competidor ativo em mais de 10 maratonas tecnológicas, incluindo **Solana Ideathon**, **SBOC (Oncology Hackathon)** e múltiplas edições do **Startup Weekend (Health e Impact)**, criando protótipos rápidos para dores complexas de saúde e sociedade.
-
----
-
-## 💼 Experiência Profissional & Liderança
-
-**Toastmasters International (Avenida Paulista)** *VP de Relações Públicas* | *Jul 2025 - Presente*
-* Liderança de estratégias de comunicação e RP do clube, aprimorando competências avançadas de oratória, liderança e engajamento comunitário.
-
-**XP Investimentos** *Assessor de Investimentos* | *Mar 2023 - Jan 2025*
-* Atendimento e consultoria para clientes de alta renda (*High-Net-Worth*), realizando análises de mercado para otimização e alocação estratégica de portfólios de investimento.
-
-**Helbor Empreendimentos S/A** *Consultor de Investimentos Imobiliários* | *Mai 2021 - Mar 2023*
-* Consultoria estratégica em investimentos imobiliários, focada em tração de vendas e satisfação do cliente.
-
-**Missão (Partido Político)** *Co-fundador* * Atuação na estruturação fundamental da organização, desenvolvendo habilidades de mobilização comunitária, trabalho em equipe e liderança.
-
-**Instituto Mauá de Tecnologia** *Pesquisador de Iniciação Científica* | *Fev 2018 - Dez 2018*
-* Pesquisa voltada à remoção de poluentes através de biomassa de algas pirolisadas. Atuação em testes laboratoriais, análise de dados experimentais e elaboração de relatórios técnicos.
+### 💡 Hackathon Competitor & Maker | *Various Events*
+* Competed in 10+ hackathons, including the **Solana Ideathon**, **SBOC (Oncology Hackathon)**, and multiple **Startup Weekends (Health & Impact)**, rapidly prototyping technical solutions for complex social and health issues.
 
 ---
 
-## 🎓 Formação Acadêmica
+## 💼 Experience & Leadership
 
-* **Universidade de São Paulo (USP)** Bacharelado em Ciência de Dados | *Previsão de Conclusão: 2026*
-* **Instituto Mauá de Tecnologia (IMT)** Bacharelado em Engenharia Química | *Fev 2014 - Dez 2018*
+**Toastmasters International (Avenida Paulista)** | *VP of Public Relations* | *Jul 2025 - Present*
+* Leading communication and PR strategies for the club.
+* Actively developing advanced public speaking, communication, and leadership skills to drive community engagement.
+
+**XP Investimentos** | *Investment Advisor* | *Mar 2023 - Jan 2025*
+* Advised high-net-worth clients, leveraging financial expertise and market analysis to optimize investment portfolios.
+
+**Helbor Empreendimentos S/A** | *Real Estate Investment Consultant* | *May 2021 - Mar 2023*
+* Provided strategic real estate investment consulting, driving sales and client satisfaction.
+
+**Missão (Political Party)** | *Co-founder*
+* Collaborated in the foundational structuring of the organization, strengthening leadership, teamwork, and community mobilization skills.
+
+**Instituto Mauá de Tecnologia** | *Undergraduate Researcher* | *Feb 2018 - Dec 2018*
+* Researched pollutant removal using pyrolyzed algae biomass. Conducted laboratory tests, experimental data analysis, and authored technical reports.
 
 ---
 
-## 🤝 Voluntariado & Soft Skills
-* **JCI Brasil-Japão:** Membro ativo; entusiasta do trabalho social proativo, liderança servil e engajamento de pessoas em iniciativas de alto impacto.
+## 🎓 Education
+
+* **Universidade de São Paulo (USP)** | B.S. in Data Science | *Expected Graduation: 2026*
+* **Instituto Mauá de Tecnologia (IMT)** | B.S. in Chemical Engineering | *Feb 2014 - Dec 2018*
+
+---
+
+## 🤝 Volunteering & Soft Skills
+* **JCI Brasil-Japão:** Active member; passionate about proactive social work, team leadership, and engaging others in high-impact initiatives.
 * **Fellow Trae**
